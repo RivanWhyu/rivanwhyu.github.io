@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Praktikum CSS Layouting </title>
+        <style>
+            body {
+                background-color: rgb(46, 45, 45);
+            }
+            .head {
+                margin: -9px -8px;
+                height: 55px;
+                background: linear-gradient(to right, #022572, #001DAD);
+            }
+            button {
+                margin: 10px;
+                width: 100px;
+                padding: 9px;
+                text-align: center;
+                font-weight: bold;
+                color: #ffffff;
+                background: rgb(46, 45, 45);
+                cursor: pointer;
+            }
+            .gambar {
+                margin: 9px -8px;
+                width: 80rem;
+                height: 15rem;
+            }
+            .container {
+                display: flex;
+                background: white;
+                padding-bottom: 70px;
+                width: 1500px;
+            }
+            .main {
+                display: flex;
+                gap: 20px;
+                margin-top: -13px;
+                margin-right: -8px;
+            }
+            .kiri {
+                width: 40%;
+                padding: 20px;
+                color: #ffffff;
+            }
+            .kanan {
+                width: 60%;
+                padding: 20px;
+            }
+            .box-container {
+                display: flex;
+                gap: 20px;
+            }
+            .box {
+                width: 80px;
+                height: 80px;
+                background-color: #bfbfbf;
+                border: 3px solid #333;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-weight: bold;
+            }
+            .footer {
+                background-color: #222;
+                color: white;
+                text-align: center;
+                padding: 5px;
+                margin-top: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="head">
+            <div>
+                <button type="button">HOME</button>
+                <button type="button">PROFIL</button>
+                <button type="button">CONTACT</button>
+            </div>
+        </div>
+        <img class="gambar" src="Wallpaper Windows.jpg">
+        <div class="main">
+            <div class="kiri">
+                <h2>TENTANG AKU</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+            </div>
+            <div class="container">
+                <div class="kanan">
+                    <div class="box-container">
+                        <div class="box">SD</div>
+                        <div class="box">SMP</div>
+                        <div class="box">SMA</div>
+                        <div class="box">S1</div>
+                    </div>
+                    <p>
+                        Kisah Sekolahku : Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut 
+                        aliquip ex ea commodo consequat.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            © 2025 - Dibuat oleh Saya. Semua hak cipta dilindungi.
+        </div>
+    </body>
+</html>
